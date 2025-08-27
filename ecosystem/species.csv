@@ -1,0 +1,40 @@
+name,calories_provided,calories_needed,depth_range,temperature_range,food_sources
+Azure Coral,4200,0,31-40 m,23.8-27.0 °C,Sunlight
+Bronze Sea Grass,5700,0,21-30 m,27.1-30.3 °C,Sunlight
+Canopy Zoanthid,4650,0,11-20 m,30.4-33.6 °C,Waste
+Cylinder Kelp,5300,0,11-20 m,30.4-33.6 °C,Sunlight
+Meadow Weed,5100,0,31-40 m,23.8-27.0 °C,Waste
+Moon Coral,5200,0,21-30 m,27.1-30.3 °C,Waste
+Orange Drifter Sponge,4200,0,31-40 m,23.8-27.0 °C,Sunlight
+Purple Rod Algae,4700,0,21-30 m,27.1-30.3 °C,Waste
+White Sea Fern,3100,0,11-20 m,30.4-33.6 °C,Sunlight
+Aspen Trout,2600,3300,31-40 m,23.8-27.0 °C,Meadow Weed;Yellow Grouper
+Banter Shark,3600,3900,21-30 m,27.1-30.3 °C,Marauder Marlin;Great Barracuda
+Black Manatee,3900,5500,11-20 m,30.4-33.6 °C,Cylinder Kelp;Canopy Zoanthid;White Sea Fern;Brown Sea Limpet;Eddy Shrimp;Stout Halibut
+Blue Sea Star,2100,3300,21-30 m,27.1-30.3 °C,Bronze Sea Grass;Purple Rod Algae
+Brown Sea Limpet,3000,4400,11-20 m,30.4-33.6 °C,Cylinder Kelp;Canopy Zoanthid
+Chestnut Urchin,2900,3550,11-20 m,30.4-33.6 °C,Canopy Zoanthid;White Sea Fern
+Climber Crab,2500,2850,21-30 m,27.1-30.3 °C,Moon Coral;Purple Rod Algae
+Coral Caterpillar,2700,3200,11-20 m,30.4-33.6 °C,Cylinder Kelp;White Sea Fern
+Eddy Shrimp,1150,2600,11-20 m,30.4-33.6 °C,Coral Caterpillar
+Emerald Seahorse,1200,2500,21-30 m,27.1-30.3 °C,Moon Coral;Little Jellyfish;Wicked Stingray
+Flat Pilgrim Crab,4100,3950,31-40 m,23.8-27.0 °C,Meadow Weed;Orange Drifter Sponge
+Floating Parrotfish,2600,900,11-20 m,30.4-33.6 °C,Coral Caterpillar;Chestnut Urchin
+Giant Octopus,3600,4050,31-40 m,23.8-27.0 °C,Flat Pilgrim Crab;Spire Swordfish;Aspen Trout;Yellow Grouper;Sling Sea Turtle
+Great Barracuda,3800,1800,21-30 m,27.1-30.3 °C,Purple Rod Algae;Blue Sea Star;Climber Crab;Wicked Stingray;Silver Haddock;Long Sea Bass
+Heron Cod,2650,3100,11-20 m,30.4-33.6 °C,Cylinder Kelp;Canopy Zoanthid;Chestnut Urchin
+Little Jellyfish,2050,3400,21-30 m,27.1-30.3 °C,Bronze Sea Grass;Moon Coral;Silver Haddock;Marauder Marlin
+Long Sea Bass,800,2600,21-30 m,27.1-30.3 °C,Blue Sea Star;Silver Haddock;Emerald Seahorse
+Marauder Marlin,3500,3500,21-30 m,27.1-30.3 °C,Climber Crab
+Marble Meat Worm,2100,3100,31-40 m,23.8-27.0 °C,Flat Pilgrim Crab;Spiral Sea Slug;Rogue Clownfish;Velvet Mussel
+Proud Silk Whale,4750,3750,11-20 m,30.4-33.6 °C,Red Sea Snake;Floating Parrotfish;Stout Halibut;Black Manatee
+Red Sea Snake,3300,3200,11-20 m,30.4-33.6 °C,White Sea Fern;Brown Sea Limpet;Coral Caterpillar;Chestnut Urchin;Heron Cod
+Rogue Clownfish,2900,3500,31-40 m,23.8-27.0 °C,Meadow Weed;Orange Drifter Sponge;Azure Coral
+Silver Haddock,3300,3200,21-30 m,27.1-30.3 °C,Purple Rod Algae;Little Jellyfish;Emerald Seahorse
+Sling Sea Turtle,1750,1200,31-40 m,23.8-27.0 °C,Spiral Sea Slug;Velvet Mussel
+Spiral Sea Slug,2300,2500,31-40 m,23.8-27.0 °C,Meadow Weed;Azure Coral
+Spire Swordfish,2800,2600,31-40 m,23.8-27.0 °C,Azure Coral;Spiral Sea Slug;Marble Meat Worm
+Stout Halibut,3500,2800,11-20 m,30.4-33.6 °C,Coral Caterpillar;Chestnut Urchin;Floating Parrotfish
+Velvet Mussel,1500,1800,31-40 m,23.8-27.0 °C,Azure Coral
+Wicked Stingray,1100,1400,21-30 m,27.1-30.3 °C,Bronze Sea Grass;Blue Sea Star;Silver Haddock;Long Sea Bass
+Yellow Grouper,4550,3000,31-40 m,23.8-27.0 °C,Spiral Sea Slug;Marble Meat Worm;Velvet Mussel

@@ -1,0 +1,121 @@
+species_set,avg_feature_1,avg_feature_2,avg_feature_3,desired_count,undesired_count,flag
+"Coral Grouper, Triggerfish, Parrotfish",6.0,7.67,9.0,3,0,🟢
+"Reef Squid, Coral Grouper, Triggerfish",5.67,7.33,8.67,2,0,🟢
+"Reef Squid, Coral Grouper, Parrotfish",5.67,7.33,9.0,2,0,🟢
+"Reef Squid, Triggerfish, Parrotfish",5.67,7.67,9.33,2,0,🟢
+"Coral Grouper, Spotted Moray, Triggerfish",5.67,7.0,8.67,2,0,🟢
+"Coral Grouper, Spotted Moray, Parrotfish",5.67,7.0,9.0,2,0,🟢
+"Coral Grouper, Triggerfish, Blue Tang",5.67,7.33,8.33,2,0,🟢
+"Coral Grouper, Triggerfish, Sea Urchin",5.33,7.0,8.67,2,0,🟢
+"Coral Grouper, Blue Tang, Parrotfish",5.67,7.33,8.67,2,0,🟢
+"Coral Grouper, Parrotfish, Sea Urchin",5.33,7.0,9.0,2,0,🟢
+"Spotted Moray, Triggerfish, Parrotfish",5.67,7.33,9.33,2,0,🟢
+"Triggerfish, Blue Tang, Parrotfish",5.67,7.67,9.0,2,0,🟢
+"Triggerfish, Parrotfish, Sea Urchin",5.33,7.33,9.33,2,0,🟢
+"Coral Grouper, Sea Hare, Triggerfish",5.33,7.0,8.33,2,1,🔴
+"Coral Grouper, Sea Hare, Parrotfish",5.33,7.0,8.67,2,1,🔴
+"Coral Grouper, Triggerfish, Sand Eel",5.33,7.0,8.33,2,1,🔴
+"Coral Grouper, Triggerfish, Lionfish",5.67,7.33,8.67,2,1,🔴
+"Coral Grouper, Sand Eel, Parrotfish",5.33,7.0,8.67,2,1,🔴
+"Coral Grouper, Parrotfish, Lionfish",5.67,7.33,9.0,2,1,🔴
+"Sea Hare, Triggerfish, Parrotfish",5.33,7.33,9.0,2,1,🔴
+"Triggerfish, Sand Eel, Parrotfish",5.33,7.33,9.0,2,1,🔴
+"Triggerfish, Parrotfish, Lionfish",5.67,7.67,9.33,2,1,🔴
+"Reef Squid, Coral Grouper, Spotted Moray",5.33,6.67,8.67,1,0,🟢
+"Reef Squid, Coral Grouper, Blue Tang",5.33,7.0,8.33,1,0,🟢
+"Reef Squid, Coral Grouper, Sea Urchin",5.0,6.67,8.67,1,0,🟢
+"Reef Squid, Spotted Moray, Triggerfish",5.33,7.0,9.0,1,0,🟢
+"Reef Squid, Spotted Moray, Parrotfish",5.33,7.0,9.33,1,0,🟢
+"Reef Squid, Triggerfish, Blue Tang",5.33,7.33,8.67,1,0,🟢
+"Reef Squid, Triggerfish, Sea Urchin",5.0,7.0,9.0,1,0,🟢
+"Reef Squid, Blue Tang, Parrotfish",5.33,7.33,9.0,1,0,🟢
+"Reef Squid, Parrotfish, Sea Urchin",5.0,7.0,9.33,1,0,🟢
+"Coral Grouper, Spotted Moray, Blue Tang",5.33,6.67,8.33,1,0,🟢
+"Coral Grouper, Spotted Moray, Sea Urchin",5.0,6.33,8.67,1,0,🟢
+"Coral Grouper, Blue Tang, Sea Urchin",5.0,6.67,8.33,1,0,🟢
+"Spotted Moray, Triggerfish, Blue Tang",5.33,7.0,8.67,1,0,🟢
+"Spotted Moray, Triggerfish, Sea Urchin",5.0,6.67,9.0,1,0,🟢
+"Spotted Moray, Blue Tang, Parrotfish",5.33,7.0,9.0,1,0,🟢
+"Spotted Moray, Parrotfish, Sea Urchin",5.0,6.67,9.33,1,0,🟢
+"Triggerfish, Blue Tang, Sea Urchin",5.0,7.0,8.67,1,0,🟢
+"Blue Tang, Parrotfish, Sea Urchin",5.0,7.0,9.0,1,0,🟢
+"Reef Squid, Coral Grouper, Sea Hare",5.0,6.67,8.33,1,1,🔴
+"Reef Squid, Coral Grouper, Sand Eel",5.0,6.67,8.33,1,1,🔴
+"Reef Squid, Coral Grouper, Lionfish",5.33,7.0,8.67,1,1,🔴
+"Reef Squid, Sea Hare, Triggerfish",5.0,7.0,8.67,1,1,🔴
+"Reef Squid, Sea Hare, Parrotfish",5.0,7.0,9.0,1,1,🔴
+"Reef Squid, Triggerfish, Sand Eel",5.0,7.0,8.67,1,1,🔴
+"Reef Squid, Triggerfish, Lionfish",5.33,7.33,9.0,1,1,🔴
+"Reef Squid, Sand Eel, Parrotfish",5.0,7.0,9.0,1,1,🔴
+"Reef Squid, Parrotfish, Lionfish",5.33,7.33,9.33,1,1,🔴
+"Coral Grouper, Sea Hare, Spotted Moray",5.0,6.33,8.33,1,1,🔴
+"Coral Grouper, Sea Hare, Sand Eel",4.67,6.33,8.0,1,2,🔴
+"Coral Grouper, Sea Hare, Blue Tang",5.0,6.67,8.0,1,1,🔴
+"Coral Grouper, Sea Hare, Lionfish",5.0,6.67,8.33,1,2,🔴
+"Coral Grouper, Sea Hare, Sea Urchin",4.67,6.33,8.33,1,1,🔴
+"Coral Grouper, Spotted Moray, Sand Eel",5.0,6.33,8.33,1,1,🔴
+"Coral Grouper, Spotted Moray, Lionfish",5.33,6.67,8.67,1,1,🔴
+"Coral Grouper, Sand Eel, Blue Tang",5.0,6.67,8.0,1,1,🔴
+"Coral Grouper, Sand Eel, Lionfish",5.0,6.67,8.33,1,2,🔴
+"Coral Grouper, Sand Eel, Sea Urchin",4.67,6.33,8.33,1,1,🔴
+"Coral Grouper, Blue Tang, Lionfish",5.33,7.0,8.33,1,1,🔴
+"Coral Grouper, Lionfish, Sea Urchin",5.0,6.67,8.67,1,1,🔴
+"Sea Hare, Spotted Moray, Triggerfish",5.0,6.67,8.67,1,1,🔴
+"Sea Hare, Spotted Moray, Parrotfish",5.0,6.67,9.0,1,1,🔴
+"Sea Hare, Triggerfish, Sand Eel",4.67,6.67,8.33,1,2,🔴
+"Sea Hare, Triggerfish, Blue Tang",5.0,7.0,8.33,1,1,🔴
+"Sea Hare, Triggerfish, Lionfish",5.0,7.0,8.67,1,2,🔴
+"Sea Hare, Triggerfish, Sea Urchin",4.67,6.67,8.67,1,1,🔴
+"Sea Hare, Sand Eel, Parrotfish",4.67,6.67,8.67,1,2,🔴
+"Sea Hare, Blue Tang, Parrotfish",5.0,7.0,8.67,1,1,🔴
+"Sea Hare, Parrotfish, Lionfish",5.0,7.0,9.0,1,2,🔴
+"Sea Hare, Parrotfish, Sea Urchin",4.67,6.67,9.0,1,1,🔴
+"Spotted Moray, Triggerfish, Sand Eel",5.0,6.67,8.67,1,1,🔴
+"Spotted Moray, Triggerfish, Lionfish",5.33,7.0,9.0,1,1,🔴
+"Spotted Moray, Sand Eel, Parrotfish",5.0,6.67,9.0,1,1,🔴
+"Spotted Moray, Parrotfish, Lionfish",5.33,7.0,9.33,1,1,🔴
+"Triggerfish, Sand Eel, Blue Tang",5.0,7.0,8.33,1,1,🔴
+"Triggerfish, Sand Eel, Lionfish",5.0,7.0,8.67,1,2,🔴
+"Triggerfish, Sand Eel, Sea Urchin",4.67,6.67,8.67,1,1,🔴
+"Triggerfish, Blue Tang, Lionfish",5.33,7.33,8.67,1,1,🔴
+"Triggerfish, Lionfish, Sea Urchin",5.0,7.0,9.0,1,1,🔴
+"Sand Eel, Blue Tang, Parrotfish",5.0,7.0,8.67,1,1,🔴
+"Sand Eel, Parrotfish, Lionfish",5.0,7.0,9.0,1,2,🔴
+"Sand Eel, Parrotfish, Sea Urchin",4.67,6.67,9.0,1,1,🔴
+"Blue Tang, Parrotfish, Lionfish",5.33,7.33,9.0,1,1,🔴
+"Parrotfish, Lionfish, Sea Urchin",5.0,7.0,9.33,1,1,🔴
+"Reef Squid, Spotted Moray, Blue Tang",5.0,6.67,8.67,0,0,🟡
+"Reef Squid, Spotted Moray, Sea Urchin",4.67,6.33,9.0,0,0,🟡
+"Reef Squid, Blue Tang, Sea Urchin",4.67,6.67,8.67,0,0,🟡
+"Spotted Moray, Blue Tang, Sea Urchin",4.67,6.33,8.67,0,0,🟡
+"Reef Squid, Sea Hare, Spotted Moray",4.67,6.33,8.67,0,1,🔴
+"Reef Squid, Sea Hare, Sand Eel",4.33,6.33,8.33,0,2,🔴
+"Reef Squid, Sea Hare, Blue Tang",4.67,6.67,8.33,0,1,🔴
+"Reef Squid, Sea Hare, Lionfish",4.67,6.67,8.67,0,2,🔴
+"Reef Squid, Sea Hare, Sea Urchin",4.33,6.33,8.67,0,1,🔴
+"Reef Squid, Spotted Moray, Sand Eel",4.67,6.33,8.67,0,1,🔴
+"Reef Squid, Spotted Moray, Lionfish",5.0,6.67,9.0,0,1,🔴
+"Reef Squid, Sand Eel, Blue Tang",4.67,6.67,8.33,0,1,🔴
+"Reef Squid, Sand Eel, Lionfish",4.67,6.67,8.67,0,2,🔴
+"Reef Squid, Sand Eel, Sea Urchin",4.33,6.33,8.67,0,1,🔴
+"Reef Squid, Blue Tang, Lionfish",5.0,7.0,8.67,0,1,🔴
+"Reef Squid, Lionfish, Sea Urchin",4.67,6.67,9.0,0,1,🔴
+"Sea Hare, Spotted Moray, Sand Eel",4.33,6.0,8.33,0,2,🔴
+"Sea Hare, Spotted Moray, Blue Tang",4.67,6.33,8.33,0,1,🔴
+"Sea Hare, Spotted Moray, Lionfish",4.67,6.33,8.67,0,2,🔴
+"Sea Hare, Spotted Moray, Sea Urchin",4.33,6.0,8.67,0,1,🔴
+"Sea Hare, Sand Eel, Blue Tang",4.33,6.33,8.0,0,2,🔴
+"Sea Hare, Sand Eel, Lionfish",4.33,6.33,8.33,0,3,🔴
+"Sea Hare, Sand Eel, Sea Urchin",4.0,6.0,8.33,0,2,🔴
+"Sea Hare, Blue Tang, Lionfish",4.67,6.67,8.33,0,2,🔴
+"Sea Hare, Blue Tang, Sea Urchin",4.33,6.33,8.33,0,1,🔴
+"Sea Hare, Lionfish, Sea Urchin",4.33,6.33,8.67,0,2,🔴
+"Spotted Moray, Sand Eel, Blue Tang",4.67,6.33,8.33,0,1,🔴
+"Spotted Moray, Sand Eel, Lionfish",4.67,6.33,8.67,0,2,🔴
+"Spotted Moray, Sand Eel, Sea Urchin",4.33,6.0,8.67,0,1,🔴
+"Spotted Moray, Blue Tang, Lionfish",5.0,6.67,8.67,0,1,🔴
+"Spotted Moray, Lionfish, Sea Urchin",4.67,6.33,9.0,0,1,🔴
+"Sand Eel, Blue Tang, Lionfish",4.67,6.67,8.33,0,2,🔴
+"Sand Eel, Blue Tang, Sea Urchin",4.33,6.33,8.33,0,1,🔴
+"Sand Eel, Lionfish, Sea Urchin",4.33,6.33,8.67,0,2,🔴
+"Blue Tang, Lionfish, Sea Urchin",4.67,6.67,8.67,0,1,🔴
